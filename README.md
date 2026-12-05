@@ -1,4 +1,4 @@
-# Adversarial Training vs. Gaussian Augmentation on MedMNIST-C
+# Adversarial Training vs. Gaussian Augmentation for Robustness Against Corruptions in MedMNIST
 
 *Note: This README was mostly AI generated. A detailed human writeup can be found in [`writeup.pdf`](writeup.pdf).*
 
